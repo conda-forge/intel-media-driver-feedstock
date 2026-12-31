@@ -1,4 +1,4 @@
-{% set version = "26.4.5" %}
+{% set version = "26.4.6" %}
 
 package:
   name: intel-media-driver
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/intel/media-driver/archive/refs/tags/intel-media-{{ version }}.tar.gz
-  sha256: 810ad83fe2f06dac926fbde57f72dfa8227105203f6556c714a06586875d5116
+  sha256: 7a0418ae989b5abeca9a7c095a83508ab03659f9c90cd5d052f5d5b02458a404
   patches:
     - 0001-Remove-debugging-flag-to-slim-the-builds.patch
 
